@@ -155,6 +155,13 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-bottom: .8rem; }
 .hero-dates { font-size: .9rem; color: var(--ink-faint); margin: 0; }
 
+.hero-flag {
+  display: inline-block; margin: 0 0 1rem; padding: .4rem .85rem;
+  border: 1px solid var(--accent); border-radius: 999px;
+  background: var(--accent-soft); color: var(--ink);
+  font-size: .82rem; font-weight: 700; letter-spacing: .02em;
+}
+
 .pagehead { background: var(--bg-soft); border-bottom: 1px solid var(--rule); padding: 3rem 0 2.2rem; }
 .pagehead h1 { margin-bottom: .4rem; }
 

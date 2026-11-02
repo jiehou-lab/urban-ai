@@ -5,6 +5,15 @@ hero: true
 permalink: /
 ---
 
+<div class="warn">
+  <strong>Course postponed to Spring 2027 — registration is open</strong>
+  <p>The first cohort has moved from Fall 2026 to Spring 2027. Meeting days and times are to be determined;
+  we will announce them, along with the full course plan, by the end of this semester.</p>
+  <p>Registration is open and you are welcome to join. Everyone on the list will get the Spring 2027 schedule
+  by email as soon as it is set, and anyone already registered keeps their place — there is no need to sign up
+  again.</p>
+</div>
+
 ## What this is
 
 **Urban AI** is a 16-hour online, non-credit learning experience at Michigan State University. It is open to
@@ -22,7 +31,8 @@ your team, with every AI use documented.
   <div class="card">
     <span class="card-num">STRUCTURE</span>
     <h3>8 meetings, 2 hours each</h3>
-    <p>Twice a week for four weeks. Each meeting pairs a concept class with a hands-on lab and a team breakout.</p>
+    <p>Twice a week for four weeks. Each meeting pairs a concept class with a hands-on lab and a team breakout.
+    Days and times for the Spring 2027 cohort: TBD.</p>
   </div>
   <div class="card">
     <span class="card-num">LABS</span>
@@ -90,10 +100,13 @@ policy — is a five-page PDF.
 ## Get started
 
 <p class="hero-cta">
-  <a class="btn" href="{{ site.course.register_url }}">Register</a>
+  <a class="btn" href="{{ site.course.register_url }}">Register for Spring 2027</a>
   <a class="btn btn-ghost" href="{{ '/schedule/' | relative_url }}">Full schedule</a>
   <a class="btn btn-ghost" href="{{ site.course.syllabus_url | relative_url }}" target="_blank" rel="noopener">Syllabus (PDF)</a>
 </p>
+
+Registration is open now. Whatever your major, and whether or not you have touched AI before, you are welcome
+to join us — register once and we will come to you with the schedule.
 
 <p class="muted">{{ site.course.cohort_label }} · {{ site.course.cohort_dates }}<br>
 {{ site.course.program }}</p>

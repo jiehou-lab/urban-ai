@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Schedule"
-subtitle: "Eight meetings, twice a week for four weeks."
-eyebrow: "Cohort 1 · Fall 2026"
+subtitle: "Eight meetings, twice a week for four weeks. Days and times to be announced."
+eyebrow: "Cohort 1 · Spring 2027"
 permalink: /schedule/
 ---
 
@@ -20,7 +20,7 @@ permalink: /schedule/
 <ol class="timeline">
 
 <li>
-  <p class="when">Meeting 1 · Week 1 · Wed 28 Oct</p>
+  <p class="when">Meeting 1 · Week 1</p>
   <h3>Welcome &amp; What Is Urban AI?</h3>
   <p><strong>Orientation (30 min)</strong> — introduction to the learning experience, privacy and data rules, the AI Use Log, and the AI readiness pre-survey.<br>
   <strong>Class 1-1 (60 min)</strong> — urban analytics and smart cities to urban AI; how planning decisions get made; what a decision support system is. <em>Si Chen</em><br>
@@ -28,49 +28,49 @@ permalink: /schedule/
 </li>
 
 <li>
-  <p class="when">Meeting 2 · Week 1 · Mon 2 Nov</p>
+  <p class="when">Meeting 2 · Week 1</p>
   <h3>AI Basics for Urban Problems</h3>
   <p><strong>Class 1-2 (60 min)</strong> — data, features, models, training and inference; machine learning. <em>Jie Hou</em><br>
   <strong>Lab (60 min)</strong> — clustering analysis. <em>Jie Hou · Sean Tian</em></p>
 </li>
 
 <li>
-  <p class="when">Meeting 3 · Week 2 · Wed 4 Nov</p>
+  <p class="when">Meeting 3 · Week 2</p>
   <h3>Urban Analytic Models I</h3>
   <p><strong>Class 2-1 (60 min)</strong> — urban data sources, site analysis. <em>Si Chen</em><br>
   <strong>Lab (60 min)</strong> — spatial analysis and clustering. <em>Sean Tian</em></p>
 </li>
 
 <li>
-  <p class="when">Meeting 4 · Week 2 · Mon 9 Nov</p>
+  <p class="when">Meeting 4 · Week 2</p>
   <h3>Urban Analytic Models II</h3>
   <p><strong>Class 2-2 (60 min)</strong> — AI-augmented urban analytic models. <em>Si Chen</em><br>
   <strong>Lab (60 min)</strong> — time series analysis. <em>Sean Tian</em></p>
 </li>
 
 <li>
-  <p class="when">Meeting 5 · Week 3 · Wed 11 Nov</p>
+  <p class="when">Meeting 5 · Week 3</p>
   <h3>Decision Support Systems I</h3>
   <p><strong>Class 3-1 (60 min)</strong> — decision support systems (DSS) — data, model, design, and application. <em>Jie Hou &amp; Si Chen</em><br>
   <strong>Lab (60 min)</strong> — risk-response DSS. <em>Yura Gao</em></p>
 </li>
 
 <li>
-  <p class="when">Meeting 6 · Week 3 · Mon 16 Nov</p>
+  <p class="when">Meeting 6 · Week 3</p>
   <h3>Decision Support Systems II</h3>
   <p><strong>Class 3-2 (60 min)</strong> — AI-enhanced decision support systems. <em>Jie Hou</em><br>
   <strong>Lab (60 min)</strong> — DSS AI Lab. <em>Yura Gao</em></p>
 </li>
 
 <li>
-  <p class="when">Meeting 7 · Week 4 · Wed 18 Nov</p>
+  <p class="when">Meeting 7 · Week 4</p>
   <h3>Language Models in Decision Support</h3>
   <p><strong>Class 4-1 (60 min)</strong> — what language models are useful for in the decision-making process. <em>Yijia Wen</em><br>
   <strong>Lab (60 min)</strong> — text mining and clustering on planning documents. <em>Yijia Wen · Sean Tian</em></p>
 </li>
 
 <li>
-  <p class="when">Meeting 8 · Week 4 · Mon 23 Nov</p>
+  <p class="when">Meeting 8 · Week 4</p>
   <h3>AI Ethics and Wrap-Up</h3>
   <p><strong>Class 4-2 (45 min)</strong> — AI ethics: bias, equity, privacy, transparency, accountability. <em>Jie Hou</em><br>
   <strong>Discussion Forum B &amp; reflection (30 min)</strong> — how human–AI interaction will change decision-making in planning; conclusion of the learning experience, and the post-survey.</p>

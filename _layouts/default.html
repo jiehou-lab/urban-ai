@@ -48,11 +48,12 @@
         <img src="{{ '/assets/img/cmse.png' | relative_url }}" alt="MSU Department of Computational Mathematics, Science and Engineering" class="logo-cmse">
       </a>
     </div>
+    {% if site.course.postponed %}<p class="hero-flag">Postponed &middot; new cohort in Spring 2027 &middot; registration open</p>{% endif %}
     <p class="eyebrow">{{ site.course.program }}</p>
     <h1>{{ site.tagline }}</h1>
     <p class="lede">{{ site.description }}</p>
     <div class="hero-facts">
-      <div><strong>{{ site.course.hours }} hours</strong><span>{{ site.course.meetings }} × {{ site.course.meeting_length }}</span></div>
+      <div><strong>{{ site.course.hours }} hours</strong><span>{{ site.course.meetings }} × {{ site.course.meeting_length }} · days TBD</span></div>
       <div><strong>{{ site.course.format }}</strong><span>Live + async</span></div>
       <div><strong>Non-credit</strong><span>All majors welcome</span></div>
       <div><strong>No prerequisites</strong><span>No coding required</span></div>
